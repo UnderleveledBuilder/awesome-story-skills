@@ -16,7 +16,7 @@ Many projects come from the Chinese web-novel and short-drama scene, so a good s
 
 849 projects: 360 skills and prompt sets, 467 harnesses and apps, 22 research codebases · metadata updated 2026-11-23
 
-✍️ **Turn an idea into a vertical short-drama script**: [dramawriter](https://write.shortdramaskills.com) is a site made by this list's maintainer. You write one sentence; three screenwriting skills (zenstory, Shanyin and jtydhr88) each write a pitch, and you pick one blind, then see who wrote it. The pitches, the full skeleton, the characters and outline episodes 1–5 are free; after that you pay with credits. It has no effect on what gets listed or how it ranks.
+✍️ **Turn an idea into a vertical short-drama script**: [dramawriter](https://write.shortdramaskills.com/?from=gh-story-en) is a site made by this list's maintainer. You write one sentence; three screenwriting skills (zenstory, Shanyin and jtydhr88) each write a pitch, and you pick one blind, then see who wrote it. The pitches, the full skeleton, the characters and outline episodes 1–5 are free; after that you pay with credits. It has no effect on what gets listed or how it ranks.
 
 **Legend**: 🌟 featured · 📝 prompts · ⚙️ harness · 🧩 app · 🎓 research code · 💤 no updates for 180+ days · 📦 archived · ⚠️ repo unavailable
 
