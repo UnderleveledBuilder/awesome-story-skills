@@ -1111,7 +1111,7 @@ note_en = "Crucible structure is the author's own; install via the Claude Code p
 checked = 2026-10-15
 
 [[skills]]
-repo    = "frobwick/pulpgen"
+repo    = "neobruk/pulpgen"
 desc    = "CLI 写书 agent：Gemini 先生成标题、梗概、人物和逐章摘要，再按疏密策略分批写章，最后交互式 AI 编辑，XML 补丁记录状态可续跑"
 desc_en = "CLI book-writing agent: Gemini first produces title, synopsis, characters and chapter summaries, then writes chapters in batches by a density strategy, then an interactive AI editor; XML patches record state so runs can resume"
 group   = "novel"
