@@ -1111,7 +1111,7 @@ note_en = "Crucible structure is the author's own; install via the Claude Code p
 checked = 2026-10-15
 
 [[skills]]
-repo    = "neobruk/pulpgen"
+repo    = "wrybox/pulpgen"
 desc    = "CLI 写书 agent：Gemini 先生成标题、梗概、人物和逐章摘要，再按疏密策略分批写章，最后交互式 AI 编辑，XML 补丁记录状态可续跑"
 desc_en = "CLI book-writing agent: Gemini first produces title, synopsis, characters and chapter summaries, then writes chapters in batches by a density strategy, then an interactive AI editor; XML patches record state so runs can resume"
 group   = "novel"
@@ -1357,7 +1357,7 @@ note_en = "DeepSeek Harness plugin (20 novel_* tools), plus an MCP directory"
 checked = 2026-10-15
 
 [[skills]]
-repo    = "huanweide/novel-smith"
+repo    = "huanweide/storyloom-ai"
 desc    = "本地长篇工坊：探讨模式 11 步对话建世界观，章后自动抽取建角色卡/世界书，近章全文+摘要+远期压缩分层记忆，15 维拆书仿写，本地规则引擎检测 AI 味"
 desc_en = "Local long-form workshop: 11-step dialogue builds the world, character cards and world book extracted per chapter, layered memory (recent full text, summaries, compressed history), 15-dimension book teardown, local AI-prose detection"
 group   = "novel"
@@ -2356,7 +2356,7 @@ note_en = "Python + React + SQLite, launched via bat on Windows; supports OpenAI
 checked = 2026-10-15
 
 [[skills]]
-repo    = "mrigankad/NovelOS"
+repo    = "mrigankad/novelos"
 desc    = "架构→执笔→编辑→守卫→整理五角色流水线，结果并入持久 story_state，确定性连续性引擎先查断线与时间漂移再交 LLM 审校"
 desc_en = "Five-role pipeline of architect, writer, editor, guard, curator, with results merged into a persistent story_state; a deterministic continuity engine checks for broken threads and timeline drift before handing to the LLM reviewer"
 group   = "novel"
