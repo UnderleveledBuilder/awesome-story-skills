@@ -5153,7 +5153,7 @@ note_en = "Story, character and storyboard modules are still an MVP; the other h
 checked = 2026-10-15
 
 [[skills]]
-repo    = "dav-niu474/huobao-drama-ai"
+repo    = "dav-niu474/StarStage-drama-ai"
 desc    = "短剧平台的剧本工坊：章节原文→事件表→故事骨架（三幕、付费卡点、反转登记）→改编策略→剧本，再接分镜、出图、视频和配音"
 desc_en = "Script workshop for a short drama platform: source chapters to an event table to a story skeleton (three acts, paywall points, twist register) to an adaptation strategy to a script, then storyboard, image generation, video and voiceover"
 group   = "script"
