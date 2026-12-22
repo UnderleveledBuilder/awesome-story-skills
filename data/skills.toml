@@ -8527,6 +8527,19 @@ note    = "早期开发阶段；需 DeepSeek 与硅基流动 Key（可选 Claude
 note_en = "Early development; needs DeepSeek and SiliconFlow keys (Claude optional); the bundled sample scenario is incomplete"
 checked = 2026-10-15
 
+[[skills]]
+repo    = "ouba-studio/branching-story-mcp"
+desc    = "零依赖互动叙事状态内核 MCP：跟踪故事图、条件分支、持久记忆日志及 15 轮叙事连贯性基准，Python/Node 双向一致"
+desc_en = "Zero-dependency MCP server giving LLM agents a deterministic branching story-state kernel (gated choices, state transitions, persistent memory log) plus a 15-turn narrative continuity benchmark across Python and Node."
+group   = "interactive"
+methods = ["memory", "interactive"]
+format  = "harness"
+lang    = "en"
+agents  = ["claude-code", "cursor"]
+note    = "MIT 协议；支持 uvx branching-story-mcp、npx @ouba-studio/branching-story-mcp 或 deno/JSR"
+note_en = "MIT licensed; runs via uvx branching-story-mcp, npx @ouba-studio/branching-story-mcp, or JSR"
+checked = 2026-12-18
+
 # ───────────────────────── 仿写 · 同人 · 风格迁移 ─────────────────────────
 
 [[skills]]
