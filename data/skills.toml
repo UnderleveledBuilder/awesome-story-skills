@@ -3251,7 +3251,7 @@ note_en = "Positioned as co-writing, not one-click book generation. README conta
 checked = 2026-10-15
 
 [[skills]]
-repo    = "t59688/arboris-novel"
+repo    = "frankt-dev/arboris-novel"
 desc    = "写作网页应用：角色/地点/派系设定库，AI 把灵感整理成主线蓝图和章节纲要，按纲要生成章节并抽取摘要供后文使用，支持一次多版本择优"
 desc_en = "Web writing app: character/place/faction setting bible, AI turns ideas into a blueprint and chapter outlines, generates chapters and extracts summaries for later use, several versions per run"
 group   = "novel"
@@ -3263,7 +3263,7 @@ note_en = "Needs an OpenAI-compatible API; for a CLI plus editor workflow pair w
 checked = 2026-10-15
 
 [[skills]]
-repo    = "t59688/novel-kit"
+repo    = "frankt-dev/novel-kit"
 desc    = "规范驱动的 40+ 条 /novel 斜杠命令：先建「小说宪法」与 Writer 风格配置，管理角色/地点/势力/伏笔，章节按规划→撰写→审查→润色→确认推进"
 desc_en = "Spec-driven set of 40+ /novel slash commands: builds a novel constitution and Writer style profile, manages characters/locations/factions/foreshadowing, chapters go plan, write, review, polish, confirm"
 group   = "novel"
@@ -4231,7 +4231,7 @@ note_en = "Aims to pass the Zhuque AI detector; includes a web novel lexicon and
 checked = 2026-10-15
 
 [[skills]]
-repo    = "zenstory-ai/oh-story-claudecode"
+repo    = "zenstory-ai/oh-story"
 desc    = "扫榜找题材、拆爆款提节奏与素材，再按细纲逐章写；设定、大纲、追踪分文件落盘，状态卡分开作者真相与读者已知，写后脚本查 AI 句式"
 desc_en = "Finds genres via ranking-chart analysis, tears down hits for pacing and material, writes from detailed outlines; separate setting/outline/tracking files, state cards split author truth from reader knowledge, post-write AI-pattern script"
 group   = "novel"
@@ -6292,7 +6292,7 @@ note_en = "Has adventure and creative writing modes; prompts are all editable Li
 checked = 2026-10-15
 
 [[skills]]
-repo    = "badhope/world-walker"
+repo    = "badhope/starbridge"
 desc    = "互动小说规则核心+MCP：玩家行动交给 85+ 学术公式结算战斗/交易/社交/业力，Agent 只做文学转写；三层记忆撑长局，兼容酒馆角色卡与世界书"
 desc_en = "Interactive fiction rules core + MCP: player actions settle combat/trade/social/karma via 85+ academic formulas while the Agent only renders prose; three-layer memory, tavern card/world book compatible"
 group   = "interactive"
@@ -7907,7 +7907,7 @@ note_en = "Built-in HTTP Web UI for viewing character sheets and maps; includes 
 checked = 2026-10-15
 
 [[skills]]
-repo    = "Shreemahor/Fable-Friend"
+repo    = "Shreemahor/FableFriend"
 desc    = "LangGraph 互动冒险：状态记录类型、角色、张力和摘要，讲述者写剧情→配图→玩家行动→裁判改进者补细节并约束玩家，达成里程碑进入新章"
 desc_en = "LangGraph interactive adventure: state tracks genre, characters, tension and summary; narrator writes plot, illustration, player acts, a judge-improver adds detail and constrains the player; milestones start new chapters"
 group   = "interactive"
