@@ -10361,3 +10361,13 @@ format  = "skill"
 lang    = "zh"
 agents  = ["codex", "cursor", "workbuddy"]
 checked = 2026-11-23
+
+[[skills]]
+repo    = "xgmt1234/novel-revision-checker"
+desc    = "中文网文改稿质检：逐句相同率与6-gram覆盖查近抄、导语正文重复、AI套话与情绪标签、交付门禁，附长篇AI协作工作流与离线核查页"
+desc_en = "Revision QA for Chinese web novels: sentence-identical rate and 6-gram coverage to catch near-copy rewrites, intro/body duplication, AI cliche checks, delivery gates, plus a long-form AI collaboration workflow."
+group   = "novel"
+methods = ["revision", "deai"]
+format  = "skill"
+lang    = "zh"
+checked = 2026-12-30
